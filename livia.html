@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>sex sem compromisso</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #fff;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .sim {
+      background-color: #4caf50;
+      color: white;
+      cursor: pointer;
+    }
+
+    .sim:hover {
+      background-color: #45a049;
+    }
+
+    .nao {
+      background-color: #333;
+      color: #aaa;
+      cursor: default;
+      pointer-events: none; /* impede cliques e interações */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Você quer matar a sdd comigo?</h1>
+    <button class="sim" onclick="responder()">Sim</button>
+    <button class="nao">Não</button>
+    <p id="resposta"></p>
+  </div>
+
+  <script>
+    function responder() {
+      document.getElementById("resposta").textContent = "Sabia que você ia dizer sim 😄";
+    }
+  </script>
+</body>
+</html>
